@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div id="Calculator">
+      <div class="nav">
+        <div class="left">
+          <img src="./Assets/calculator.png" alt="calculator" />
+          <p>Calculator</p>
+        </div>
+        <div class="right">
+          <div class="nav-img">
+            <img src="../Assets/subtract-fill.svg" alt="mini" class="mini" />
+            <img
+              src="../Assets/Orion_reset-window.svg"
+              alt="maxi"
+              class="maxi"
+            />
+            <img src="../Assets/close-line.svg" alt="close" class="close" />
+          </div>
+        </div>
+      </div>
+      <div class="display">
+        <div class="exp"></div>
+        <p class="ans">0</p>
+      </div>
+      <div class="button-grid">
+        <button data-type="function" data-value="clear">AC</button>
+        <button data-type="function" data-value="backspace" aria-label="Delete">
+          <img
+            src="./Assets/delete-back-2-line.svg"
+            data-type="function"
+            data-value="backspace"
+            alt="backspace"
+          />
+        </button>
+        <button data-type="operator" data-value="/">
+          <img
+            src="./Assets/subtract-fill.svg"
+            data-value="/"
+            data-type="operator"
+            class="obliq"
+            alt="divide"
+          />
+        </button>
+        <button data-type="function" data-value="equals" aria-label="equals">
+          =
+        </button>
+        <button data-type="number" data-value="9">9</button>
+        <button data-type="number" data-value="8">8</button>
+        <button data-type="number" data-value="7">7</button>
+        <button data-type="operator" data-value="-">
+          <img
+            src="./Assets/subtract-fill.svg"
+            data-type="operator"
+            data-value="-"
+            alt="sub"
+          />
+        </button>
+        <button data-type="number" data-value="6">6</button>
+        <button data-type="number" data-value="5">5</button>
+        <button data-type="number" data-value="4">4</button>
+        <button data-type="operator" data-value="+">+</button>
+        <button data-type="number" data-value="3">3</button>
+        <button data-type="number" data-value="2">2</button>
+        <button data-type="number" data-value="1">1</button>
+        <button data-type="operator" data-value="%">%</button>
+        <button data-type="number" data-value="0">0</button>
+        <button data-type="number" data-value=".">.</button>
+        <button data-type="number" data-value="00">00</button>
+        <button data-type="operator" data-value="X">X</button>
+      </div>
+    </div>
+  </body>
+</html>
